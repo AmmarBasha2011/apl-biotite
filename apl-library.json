@@ -1,0 +1,18 @@
+{
+  "name": "biotite",
+  "version": "1.0.0",
+  "title": "مكتبة biotite للغة APL",
+  "description": "بنية الجزيئات الحيوية. كلمات عربية للغة APL تلف حزمة biotite.",
+  "entry": "biotite_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "biotite"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "biotite"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-biotite"
+}
